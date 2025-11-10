@@ -1,0 +1,11 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Disallow: /api/
+Disallow: /admin/
+Disallow: /worker/
+
+# Allow all other paths
+Allow: /
+
+# Sitemap
+Sitemap: https://vnit-hostel-grievance.edu/sitemap.xml
